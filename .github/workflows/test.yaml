@@ -1,0 +1,9 @@
+name: CI TEST
+on: push
+  jobs:
+    build:
+      runs-on: ubuntu-latest
+      steps:
+        - uses: actions/checkout@v3
+        - name: Run PHP Script
+          run: php test.php
